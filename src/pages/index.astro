@@ -1,0 +1,21 @@
+---
+import Calculator from '../components/Calculator';
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta
+      name="description"
+      content="计算永续合约补仓均价、保证金、累计手续费和真实保本价，并给出风险策略建议。"
+    />
+    <meta name="theme-color" content="#05080f" />
+    <title>永续合约策略与风控计算器</title>
+  </head>
+  <body>
+    <Calculator client:load />
+  </body>
+</html>
